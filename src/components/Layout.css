@@ -1,0 +1,82 @@
+/* Reinicio global */
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f4f6fb; /* Fondo general claro */
+  font-family: "Segoe UI", Roboto, sans-serif;
+  color: #333;
+}
+
+/* Contenedor principal */
+.App {
+  min-height: 100vh;
+}
+
+/* Encabezado azul */
+header {
+  width: 100%;
+  background-color: #1e3a8a; /* Azul fuerte */
+  color: white;
+  text-align: justify;
+  padding: 20px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  text-align: center;
+}
+
+/* Botón de descarga */
+header button {
+  background-color: #2563eb;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  font-size: 1rem;
+  margin-top: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+header button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* Barra de navegación */
+nav {
+  width: 100%;
+  background-color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  margin-top: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 15px 0;
+  margin: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1e3a8a;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #2563eb;
+}
+
+/* Contenido principal */
+main {
+  padding: 40px;
+  text-align: center;
+}
